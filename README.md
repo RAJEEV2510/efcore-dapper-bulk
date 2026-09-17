@@ -279,3 +279,9 @@ PlateLabelMapping.Api/
 - You can express the operation as a predicate (`UPDATE … WHERE …` or `DELETE … WHERE …`) — use EF Core's `ExecuteUpdateAsync` / `ExecuteDeleteAsync` and skip Dapper entirely.
 
 The hybrid pattern earns its keep specifically for high-cardinality `INSERT` / upsert / mapping-attach paths.
+
+---
+
+## License
+
+[MIT](LICENSE)
