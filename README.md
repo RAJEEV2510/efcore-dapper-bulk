@@ -1,4 +1,6 @@
-# PlateLabelMapping
+# PlateLabelMapping: Hybrid EF Core + Dapper Bulk Data Layer
+
+![build](https://github.com/RAJEEV2510/efcore-dapper-bulk/actions/workflows/build.yml/badge.svg) ![.NET 8](https://img.shields.io/badge/.NET-8-512BD4?logo=dotnet) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql) ![EF Core 8](https://img.shields.io/badge/EF%20Core-8-512BD4)
 
 A showcase ASP.NET Core Web API demonstrating a **hybrid data-access strategy** for a many-to-many relationship between `PlateNumber` and `Label` — using **EF Core** for single-row CRUD and **Dapper + raw SQL (COPY / UNNEST)** for bulk operations.
 
